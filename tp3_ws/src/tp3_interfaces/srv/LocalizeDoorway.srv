@@ -1,0 +1,5 @@
+# Detect the doorway currently visible in front of the robot.
+---
+bool success
+geometry_msgs/PoseStamped doorway_pose
+float32 width

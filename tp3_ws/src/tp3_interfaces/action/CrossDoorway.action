@@ -1,0 +1,6 @@
+# Detect the next doorway and cross it.
+---
+bool success
+string message
+---
+string phase
