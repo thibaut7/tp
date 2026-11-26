@@ -1,0 +1,8 @@
+# Move the robot to a pose expressed in the odom frame.
+geometry_msgs/PoseStamped target_pose
+---
+# True when both the position and orientation were reached.
+bool success
+---
+# Remaining distance to the target position, in metres.
+float32 distance_remaining
